@@ -6,8 +6,9 @@
 This repository contains the data processing scripts, network analysis tools, and statistical analysis pipeline for the paper:
 
 > **Simulated visual impairment reorganizes information pathways in a moving crowd**\
-> Michael Napoli, Fabiana Sofia Ricci, John-Ross Rizzo, and Maurizio Porfiri\
-> *New York University*
+> Michael Napoli\*, Fabiana Sofia Ricci\*, John-Ross Rizzo, and Maurizio Porfiri\
+> New York University\
+> *M.N. and F.S.R. contributed equally to this work.
 
 ---
 
